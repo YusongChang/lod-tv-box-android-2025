@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"></LinearLayout>
+    <!-- 上方元素已移除背景 : android:background="@color/exo_bottom_bar_background"-->
+    <!--    <View android:id="@id/exo_controls_background" android:layout_width="0.0dip" android:layout_height="0.0dip" />-->
+
+    <!--    <LinearLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">-->
+    <!--        <include layout="@layout/exo_styled_player_control_rewind_button" />-->
+    <!--        <ImageView android:id="@id/exo_play_pause" android:layout_centerInParent="true" style="@style/ExoStyledControls.Button.Center.PlayPause" />-->
+    <!--        <include layout="@layout/exo_styled_player_control_ffwd_button" />-->
+    <!--    </LinearLayout>-->
+
+    <FrameLayout
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/exo_styled_bottom_bar_height"
+        android:layout_gravity="bottom"
+        android:layout_marginTop="@dimen/exo_styled_bottom_bar_margin_top"
+        android:background="@color/exo_bottom_bar_background"
+        android:layoutDirection="ltr">
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="20.0dip" />
+
+        <LinearLayout
+            android:id="@id/exo_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="start|center"
+            android:layoutDirection="ltr"
+            android:paddingStart="@dimen/exo_styled_bottom_bar_time_padding"
+            android:paddingLeft="@dimen/exo_styled_bottom_bar_time_padding"
+            android:paddingEnd="@dimen/exo_styled_bottom_bar_time_padding"
+            android:paddingRight="@dimen/exo_styled_bottom_bar_time_padding">
+
+            <TextView
+                android:id="@id/exo_position"
+                style="@style/ExoStyledControls.TimeText.Position" />
+
+            <TextView style="@style/ExoStyledControls.TimeText.Separator" />
+
+            <TextView
+                android:id="@id/exo_duration"
+                style="@style/ExoStyledControls.TimeText.Duration"
+                android:layout_marginRight="10.0dip" />
+
+            <ImageButton
+                android:id="@+id/btn_volume"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:src="@drawable/ic_baseline_volume_up" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@id/exo_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center|center"
+            android:layoutDirection="ltr"
+            android:paddingStart="@dimen/exo_styled_bottom_bar_time_padding"
+            android:paddingLeft="@dimen/exo_styled_bottom_bar_time_padding"
+            android:paddingEnd="@dimen/exo_styled_bottom_bar_time_padding"
+            android:paddingRight="@dimen/exo_styled_bottom_bar_time_padding">
+
+            <include layout="@layout/exo_styled_player_control_rewind_button" />
+
+            <ImageView
+                android:id="@id/exo_play_pause"
+                style="@style/ExoStyledControls.Button.Center.PlayPause"
+                android:layout_centerInParent="true" />
+
+            <include layout="@layout/exo_styled_player_control_ffwd_button" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@id/exo_basic_controls"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end|center"
+            android:layoutDirection="ltr">
+
+            <CheckBox
+                android:id="@+id/checkbox_lock"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="鎖定"
+                android:textColor="#FFFFFF" />
+
+
+
+            <TextView
+                android:id="@+id/text_playback"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:padding="15.0dip"
+                android:textColor="@color/white" />
+
+            <ImageButton
+                android:id="@+id/btn_fullscreen"
+                style="@style/ExoStyledControls.Button.Bottom.FullScreen" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <com.google.android.exoplayer2.ui.DefaultTimeBar
+        android:id="@id/exo_progress"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_marginBottom="@dimen/exo_styled_progress_margin_bottom"
+        app:bar_height="8.0dip"
+        app:scrubber_disabled_size="15.0dip"
+        app:scrubber_dragged_size="20.0dip"
+        app:scrubber_enabled_size="15.0dip" />
+
+    <ProgressBar
+        android:id="@+id/progress_bar"
+        android:layout_width="80.0dip"
+        android:layout_height="80.0dip"
+        android:layout_gravity="center"
+        android:visibility="gone" />
+</merge>

@@ -1,0 +1,4 @@
+com/android/lod/ExampleInstrumentedTest.java
+ com.android.lod.ExampleInstrumentedTest
+com/android/lod/test/BuildConfig.java
+ com.android.lod.test.BuildConfig

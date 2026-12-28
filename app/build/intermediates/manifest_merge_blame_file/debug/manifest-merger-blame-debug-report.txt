@@ -1,0 +1,232 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.android.lod"
+4    android:versionCode="261127001"
+5    android:versionName="261127001" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+8-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="33" />
+9-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml
+10
+11    <uses-feature
+11-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:6:5-87
+12        android:name="android.software.leanback"
+12-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:6:19-59
+13        android:required="false" />
+13-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:6:60-84
+14
+15    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+15-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:8:5-76
+15-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:8:22-73
+16    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+16-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:9:5-73
+16-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:9:22-70
+17    <uses-permission android:name="android.permission.BLUETOOTH" />
+17-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:10:5-68
+17-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:10:22-65
+18    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+18-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:11:5-74
+18-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:11:22-71
+19    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+19-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:12:5-81
+19-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:12:22-78
+20    <uses-permission android:name="android.permission.INTERNET" />
+20-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:13:5-67
+20-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:13:22-64
+21    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+21-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:14:5-79
+21-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:14:22-76
+22    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+22-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:15:5-76
+22-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:15:22-73
+23    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+23-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:16:5-79
+23-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:16:22-76
+24    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+24-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:17:5-81
+24-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:17:22-78
+25    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+25-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:18:5-79
+25-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:18:22-76
+26    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+26-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:19:5-78
+26-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:19:22-75
+27    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+27-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:20:5-77
+27-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:20:22-74
+28    <uses-permission android:name="android.permission.WRITE_SETTINGS" />
+28-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:21:5-23:47
+28-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:22:9-57
+29    <uses-permission android:name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS" />
+29-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:24:5-26:47
+29-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:25:9-68
+30    <uses-permission android:name="android.permission.INSTALL_PACKAGES" />
+30-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:27:5-29:47
+30-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:28:9-59
+31    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+31-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:30:5-83
+31-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:30:22-80
+32    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+32-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:31:5-81
+32-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:31:22-78
+33    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+33-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:32:5-80
+33-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:32:22-77
+34    <uses-permission android:name="android.permission.ACCESS_DOWNLOAD_MANAGER" />
+34-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:33:5-82
+34-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:33:22-79
+35    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+35-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:34:5-82
+35-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:34:22-79
+36
+37    <application
+37-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:36:5-110:19
+38        android:allowBackup="true"
+38-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:37:9-35
+39        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+39-->[androidx.core:core:1.7.0] C:\Users\User\.gradle\caches\transforms-3\d8338c189490aee58604e111af57865f\transformed\core-1.7.0\AndroidManifest.xml:24:18-86
+40        android:debuggable="true"
+41        android:icon="@mipmap/ic_launcher"
+41-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:38:9-43
+42        android:label="@string/app_name"
+42-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:39:9-41
+43        android:networkSecurityConfig="@xml/network_security_config"
+43-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:40:9-69
+44        android:roundIcon="@mipmap/ic_launcher_round"
+44-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:41:9-54
+45        android:supportsRtl="true"
+45-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:42:9-35
+46        android:testOnly="true"
+47        android:theme="@style/Theme.Piray" >
+47-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:43:9-43
+48        <activity
+48-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:46:9-53:20
+49            android:name="com.android.lod.ReserveDialogActivity"
+49-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:47:13-50
+50            android:exported="false"
+50-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:48:13-37
+51            android:theme="@style/dialog_style" >
+51-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:49:13-48
+52            <meta-data
+52-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:50:13-52:36
+53                android:name="android.app.lib_name"
+53-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:51:17-52
+54                android:value="" />
+54-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:52:17-33
+55        </activity>
+56        <activity
+56-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:54:9-61:20
+57            android:name="com.android.lod.UrgentDialogActivity"
+57-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:55:13-49
+58            android:exported="false"
+58-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:56:13-37
+59            android:theme="@style/dialog_style" >
+59-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:57:13-48
+60            <meta-data
+60-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:50:13-52:36
+61                android:name="android.app.lib_name"
+61-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:51:17-52
+62                android:value="" />
+62-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:52:17-33
+63        </activity>
+64
+65        <service
+65-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:63:9-66:39
+66            android:name="com.android.lod.FgService"
+66-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:64:13-38
+67            android:enabled="true"
+67-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:65:13-35
+68            android:exported="true" />
+68-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:66:13-36
+69
+70        <activity
+70-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:68:9-70:40
+71            android:name="com.android.lod.VideoActivity"
+71-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:69:13-42
+72            android:exported="false" />
+72-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:70:13-37
+73        <activity
+73-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:71:9-74:40
+74            android:name="com.android.lod.WebActivity"
+74-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:72:13-40
+75            android:exported="false"
+75-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:74:13-37
+76            android:hardwareAccelerated="true" />
+76-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:73:13-47
+77        <activity
+77-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:75:9-99:20
+78            android:name="com.android.lod.MainActivity"
+78-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:76:13-41
+79            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+79-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:77:13-83
+80            android:exported="true"
+80-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:81:13-36
+81            android:hardwareAccelerated="true"
+81-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:78:13-47
+82            android:screenOrientation="landscape"
+82-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:79:13-50
+83            android:windowSoftInputMode="adjustPan" >
+83-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:80:13-52
+84            <intent-filter>
+84-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:82:13-88:29
+85                <action android:name="android.intent.action.MAIN" />
+85-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:83:17-69
+85-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:83:25-66
+86
+87                <category android:name="android.intent.category.HOME" />
+87-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:84:17-73
+87-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:84:27-70
+88                <category android:name="android.intent.category.DEFAULT" />
+88-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:85:17-76
+88-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:85:27-73
+89                <category android:name="android.intent.category.LAUNCHER" />
+89-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:86:17-77
+89-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:86:27-74
+90                <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+90-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:87:17-86
+90-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:87:27-83
+91            </intent-filter>
+92            <intent-filter>
+92-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:89:13-93:29
+93                <action android:name="android.settings.SETTINGS" />
+93-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:90:17-68
+93-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:90:25-65
+94
+95                <category android:name="android.intent.category.DEFAULT" />
+95-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:85:17-76
+95-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:85:27-73
+96            </intent-filter>
+97            <intent-filter>
+97-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:94:13-98:29
+98                <action android:name="android.settings.WIRELESS_SETTINGS" />
+98-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:95:17-77
+98-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:95:25-74
+99
+100                <category android:name="android.intent.category.DEFAULT" />
+100-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:85:17-76
+100-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:85:27-73
+101            </intent-filter>
+102        </activity>
+103
+104        <provider
+104-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:101:9-109:20
+105            android:name="androidx.core.content.FileProvider"
+105-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:102:13-62
+106            android:authorities="com.android.lod.fileProvider"
+106-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:103:13-63
+107            android:exported="false"
+107-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:104:13-37
+108            android:grantUriPermissions="true" >
+108-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:105:13-47
+109            <meta-data
+109-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:106:13-108:54
+110                android:name="android.support.FILE_PROVIDER_PATHS"
+110-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:107:17-67
+111                android:resource="@xml/file_paths" />
+111-->E:\LOD_Box_AtHome_2026\LOD_tekom_115_student_app_2026\app\src\main\AndroidManifest.xml:108:17-51
+112        </provider>
+113    </application>
+114
+115</manifest>

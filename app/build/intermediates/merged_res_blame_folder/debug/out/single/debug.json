@@ -1,0 +1,198 @@
+[
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\drawable_seek_bar_thumb.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\drawable\\seek_bar_thumb.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\drawable_ic_baseline_done.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\drawable\\ic_baseline_done.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\mipmap-mdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\xml_network_security_config.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\xml\\network_security_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\layout_watermark.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\layout\\watermark.xml"
+    },
+    {
+        "merged": "com.android.lod.app-merged_res-22:/layout_activity_web.xml.flat",
+        "source": "com.android.lod.app-main-24:/layout/activity_web.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\drawable_bg_circle_orange.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\drawable\\bg_circle_orange.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\drawable-v24_ic_baseline_volume_up.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\drawable-v24\\ic_baseline_volume_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\drawable_circular_progress_bar.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\drawable\\circular_progress_bar.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\mipmap-hdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\drawable-v24_ic_baseline_music_note.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\drawable-v24\\ic_baseline_music_note.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\layout_pager_item.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\layout\\pager_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\drawable-v24_ic_baseline_dehaze.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\drawable-v24\\ic_baseline_dehaze.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\layout_activity_web.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\layout\\activity_web.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\layout_urgent_dialog.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\layout\\urgent_dialog.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\layout_activity_urgent_dialog.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\layout\\activity_urgent_dialog.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\drawable-v24_ic_cards_heart.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\drawable-v24\\ic_cards_heart.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\drawable-v24_ic_cards_heart_outline.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\drawable-v24\\ic_cards_heart_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\layout_activity_reserve_dialog.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\layout\\activity_reserve_dialog.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\layout_pager_evaluation.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\layout\\pager_evaluation.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\drawable_ic_arrow_up.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\drawable\\ic_arrow_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\layout_activity_video.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\layout\\activity_video.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\layout_pager_rating.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\layout\\pager_rating.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\xml_file_paths.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\xml\\file_paths.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\menu_toolbar_menu.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\menu\\toolbar_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\drawable_ic_baseline_settings.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\drawable\\ic_baseline_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\drawable_bg_circle_dark.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\drawable\\bg_circle_dark.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\layout_player_controller.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\layout\\player_controller.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\drawable_seek_bar_progress.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\drawable\\seek_bar_progress.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\drawable_bg_orange_pill.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\drawable\\bg_orange_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\mipmap-xxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\drawable-v24_ic_baseline_volume_off.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\drawable-v24\\ic_baseline_volume_off.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\layout_pager_quiz.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\layout\\pager_quiz.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\layout_progress.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\layout\\progress.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\drawable_ic_arrow_down.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\drawable\\ic_arrow_down.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\drawable_circular_shape.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\drawable\\circular_shape.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\layout_audio_volume.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-main-24:\\layout\\audio_volume.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-merged_res-22:\\drawable-anydpi-v24_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\7.3.3\\com.android.lod.app-pngs-17:\\drawable-anydpi-v24\\ic_launcher_foreground.xml"
+    }
+]

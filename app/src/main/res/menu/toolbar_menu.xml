@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/quality_item"
+        android:title="@string/menu_quality"
+        app:showAsAction="always" />
+    <item android:icon="@drawable/ic_baseline_dehaze"
+        android:id="@+id/section_item" android:title="章節"
+        app:showAsAction="always">
+    </item>
+    <item android:icon="@drawable/ic_cards_heart_outline"
+        android:id="@+id/favour_item" android:title="蒐藏"
+        app:showAsAction="always" />
+</menu>

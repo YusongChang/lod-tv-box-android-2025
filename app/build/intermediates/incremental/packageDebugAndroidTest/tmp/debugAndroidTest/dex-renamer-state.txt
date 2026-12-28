@@ -1,0 +1,13 @@
+#Thu Oct 08 15:13:12 CST 2026
+base.0=E\:\\LOD_Box_AtHome_2026\\LOD_tekom_115_student_app_2026\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeExtDexDebugAndroidTest\\classes.dex
+base.1=E\:\\LOD_Box_AtHome_2026\\LOD_tekom_115_student_app_2026\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+base.2=E\:\\LOD_Box_AtHome_2026\\LOD_tekom_115_student_app_2026\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\4\\classes.dex
+base.3=E\:\\LOD_Box_AtHome_2026\\LOD_tekom_115_student_app_2026\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\6\\classes.dex
+path.0=classes.dex
+path.1=0/classes.dex
+path.2=4/classes.dex
+path.3=6/classes.dex
+renamed.0=classes.dex
+renamed.1=classes2.dex
+renamed.2=classes3.dex
+renamed.3=classes4.dex

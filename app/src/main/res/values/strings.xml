@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">LOD</string>
+    <string name="menu_quality"><font color="blue">畫質</font></string>
+    <string name="btn_notice_finish">[→ 考前宣讀觀看完畢，進入測驗]</string>
+    <string name="prev_page">上一頁</string>
+    <string name="next_page">下一頁</string>
+</resources>
